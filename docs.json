@@ -1,0 +1,46 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "theme": "mint",
+  "name": "Grow CRM - Commissions",
+  "colors": {
+    "primary": "#16a34a",
+    "light": "#22c55e",
+    "dark": "#15803d"
+  },
+  "navigation": {
+    "groups": [
+      {
+        "group": "Getting Started",
+        "pages": [
+          "getting-started",
+          "settings"
+        ]
+      },
+      {
+        "group": "How It Works",
+        "pages": [
+          "how-commissions-work",
+          "refunds-and-clawbacks"
+        ]
+      },
+      {
+        "group": "Using Commissions",
+        "pages": [
+          "commissions",
+          "invoice-commissions",
+          "client-assignments",
+          "payouts",
+          "my-commissions",
+          "reports"
+        ]
+      },
+      {
+        "group": "Reference",
+        "pages": [
+          "statuses",
+          "emails"
+        ]
+      }
+    ]
+  }
+}
